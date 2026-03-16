@@ -8,7 +8,6 @@ import cv2
 import numpy as np
 
 
-#you can download features files from jupyter notebook as script
 # === Import your custom modules ===
 from ALD_CAMERA_CAL import get_new_camera_matrix
 from ALD_COLORANDGRAD import Color_and_Grad
