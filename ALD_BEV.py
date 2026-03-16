@@ -9,6 +9,10 @@ import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.image as mpimg
 
+#temporary code to test the function
+# img = mpimg.imread("test_image.jpg")
+# gray = cv2.cvtColor(img, cv2.COLOR_RGB2GRAY)
+# Combinedimg = cv2.Canny(gray, 50, 150)
 def Bev(Combinedimg):
     shape_of_img = Combinedimg.shape
     
